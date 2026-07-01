@@ -57,13 +57,9 @@ class _MyHomePageState extends State<MyHomePage> {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
-                ClipOval(
-                  child: Image.network(
-                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA0jVugmNRb834GB2tk_U_oj0ginIGKDVzcdoTwJOXLgB75oniycybMPbaf_ve-HMyaRn9iRV0f_nei_aUzFESN19a4oCVBjsd7EAIew&s=10",
-                    width: 85,
-                    height: 85,
-                    fit: BoxFit.cover,
-                  ),
+                CircleAvatar(
+                  radius: 40,
+                  backgroundImage: AssetImage("assets/233321.jpg"),
                 ),
                 Column(
                   children: [
@@ -139,14 +135,12 @@ class _MyHomePageState extends State<MyHomePage> {
                     foregroundColor: Colors.grey,
                     padding: EdgeInsets.symmetric(vertical: 5, horizontal: 70),
                     shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(4),
+                      borderRadius: BorderRadius.circular(4),
                     ),
                   ),
                   child: Text("ข้อความ"),
                 ),
-              SizedBox(height: 20,),
-
-
+                SizedBox(height: 20),
 
                 // OutlinedButton(
                 //   onPressed: () => {},
@@ -157,12 +151,14 @@ class _MyHomePageState extends State<MyHomePage> {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                IconButton(onPressed: ()=>{}, icon: Icon(Icons.grid_on)),
-                IconButton(onPressed: ()=>{}, icon: Icon(Icons.assignment_ind_outlined))
+                IconButton(onPressed: () => {}, icon: Icon(Icons.grid_on)),
+                IconButton(
+                  onPressed: () => {},
+                  icon: Icon(Icons.assignment_ind_outlined),
+                ),
                 // OutlinedButton(onPressed: ()=>{}, child: Icon(Icons.grid_on)),
                 // OutlinedButton(onPressed: ()=>{}, child: Icon(Icons.assignment_ind_outlined))
               ],
-
             ),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -185,7 +181,7 @@ class _MyHomePageState extends State<MyHomePage> {
                   child: Image.asset("assets/m3.jpg", fit: BoxFit.cover),
                 ),
               ],
-            )
+            ),
             // ClipOval(
             //   child: Image.network(
             //     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA0jVugmNRb834GB2tk_U_oj0ginIGKDVzcdoTwJOXLgB75oniycybMPbaf_ve-HMyaRn9iRV0f_nei_aUzFESN19a4oCVBjsd7EAIew&s=10",
